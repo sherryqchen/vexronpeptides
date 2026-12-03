@@ -1,0 +1,9 @@
+{
+  "_note": "Fill these in with your real arrangements. Anything left null or empty is shown on the site as 'confirmed in your quotation'. Example values: dispatchFrom \"Hong Kong\", processingTime \"2-3 business days\", deliveryTimes [{\"region\": \"United States\", \"time\": \"7-12 business days\"}], carriers [\"DHL Express\", \"FedEx\"], paymentMethods [\"Bank transfer (T/T)\", \"Wise\"], claimsWindowDays 7.",
+  "dispatchFrom": null,
+  "processingTime": null,
+  "deliveryTimes": [],
+  "carriers": [],
+  "paymentMethods": [],
+  "claimsWindowDays": null
+}

@@ -66,3 +66,18 @@
 .price-display .price-volume{flex-basis:100%;color:var(--blue);font-weight:500}
 .item-price{color:var(--ink)!important;font-weight:600;margin-top:3px}
 @media (max-width:760px){.card-body p.card-price{margin:-10px 0 12px;font-size:11px}.card-price strong{font-size:17px}.price-display strong{font-size:26px}}
+.field-hint{font-size:12px;font-weight:400;color:#9a5b00}
+.field .optional{font-weight:400;color:var(--muted);font-size:12px}
+.restricted-note{margin:-4px 0 20px}
+.verify-box{border-left:3px solid var(--blue);background:var(--pale);padding:16px 20px;margin-bottom:20px}
+.verify-box h3{font-size:17px;margin-bottom:6px}
+.verify-box p{font-size:13px;margin:0}
+.ruo-note{font-size:12px;line-height:1.6;color:#6b4a00;background:#fff8e6;border:1px solid #f1dca6;border-radius:var(--radius);padding:10px 14px;margin:0 0 18px}
+.ruo-note a{color:inherit;font-weight:600}
+.catalogue-ruo{margin:28px 0 0}
+.terms ul{padding-left:20px;color:var(--muted);line-height:1.8}
+.terms h2{font-size:22px}
+
+/* Home FAQ */
+.faq-section{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.faq-section>div:first-child p{max-width:340px}.faq-list details:first-child{border-top:1px solid var(--line)}.faq-list summary{list-style:none;display:flex;justify-content:space-between;gap:20px;font-size:16px}.faq-list summary::-webkit-details-marker{display:none}.faq-list summary:after{content:'+';font-size:22px;line-height:1;color:var(--blue);flex-shrink:0}.faq-list details[open] summary:after{content:'−'}.faq-list details p a{color:var(--blue)}.shipping .table-scroll{margin-bottom:12px}
+@media(max-width:760px){.faq-section{grid-template-columns:1fr;gap:20px}.faq-list summary{font-size:15px}}

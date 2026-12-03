@@ -1,0 +1,24 @@
+{
+  "termsLastUpdated": "2026-12-04",
+  "legalReviewed": false,
+  "restrictedDestinations": [
+    { "code": "CU", "name": "Cuba" },
+    { "code": "IR", "name": "Iran" },
+    { "code": "KP", "name": "North Korea" },
+    { "code": "SY", "name": "Syria" }
+  ],
+  "restrictedRegionsNote": "the Crimea, Donetsk and Luhansk regions of Ukraine",
+  "buyerTypes": [
+    "University or academic laboratory",
+    "Research institute or non-profit laboratory",
+    "Biotechnology or pharmaceutical company",
+    "Contract research organisation (CRO)",
+    "Analytical or testing laboratory",
+    "Distributor supplying research institutions"
+  ],
+  "freeEmailDomains": [
+    "gmail.com", "googlemail.com", "yahoo.com", "ymail.com", "hotmail.com", "outlook.com", "live.com", "msn.com",
+    "icloud.com", "me.com", "mac.com", "aol.com", "proton.me", "protonmail.com", "gmx.com", "gmx.net", "mail.com",
+    "zoho.com", "yandex.com", "yandex.ru", "qq.com", "163.com", "126.com", "sina.com", "foxmail.com"
+  ]
+}

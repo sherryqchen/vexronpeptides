@@ -26,7 +26,7 @@ Google Drive folder: https://drive.google.com/drive/folders/1SJjZkF0KWDBId54uQVl
 
 ## What works
 
-Search/filter/sort products; static product URLs; specification selector; browser-local enquiry shortlist; original report search/open; creator/distributor enquiry forms; direct enquiry email delivery; referral capture (`?ref=creator-code`); responsive navigation; accessible focus states.
+Search/filter/sort products; static product URLs; specification selector; browser-local enquiry shortlist; original report search/open; research quote and distributor enquiry forms; direct enquiry email delivery; responsive navigation; accessible focus states.
 
 ## Contact and launch configuration
 
@@ -39,3 +39,15 @@ This is an owner-private review deployment, with `noindex` and disallow-all robo
 Dependency-free static generation and native browser JavaScript, chosen for the requested five presentation/catalogue page types. Source data, templates and client interactions are separated. It can be migrated into a CMS-backed framework without changing the content model. Deployment metadata lives in `.openai/hosting.json`.
 
 本地预览默认使用 4173；端口占用时自动尝试后续端口，以终端输出的 Local 地址为准。可通过 `PORT=4200 npm run dev` 指定起始端口。
+
+## Sales policy (research use only)
+
+`source-materials/sales-policy.json` holds the Terms of Sale date, the restricted destinations, the accepted organisation types and the free-email domains that trigger extra verification. The site build and the enquiry Worker both read it, so a change there updates the Terms page (`/terms/`), the country list and the server-side checks together. Redeploy the Worker after changing it.
+
+- The quote form only accepts listed organisation types, requires role, organisation website, research-use confirmation and Terms acceptance, and hides restricted destinations. The Worker enforces the same rules.
+- Each enquiry email lists verification flags (free email domain, no EIN/registration number, email domain not matching the website) for manual checking before a quotation.
+- `legalReviewed` is `false`: the Terms text and the restricted-destination list (currently U.S.-embargoed Cuba, Iran, North Korea, Syria and the Crimea/Donetsk/Luhansk regions) are a starting point and must be reviewed by a U.S. lawyer.
+
+- Creator/influencer collaboration and referral codes (`?ref=`) were removed: the partnership page is for research-sector distributors only, and the site no longer stores or sends referral codes.
+
+- Product images: `python3 scripts/make_vials.py` (needs Pillow) prints each product's VexronPeptides label onto the AI-generated blank vial photo `source-materials/vial-base.png` and writes `dist/assets/vials/<slug>.webp`. Run it after adding or renaming products; label box and crop are in `source-materials/vial-base.json`.

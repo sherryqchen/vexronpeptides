@@ -1,0 +1,6 @@
+{
+  "_note": "Home-page trust content. stats: shown in the facts row (must be true and verifiable). factoryPhotos: put image files in dist/assets/factory/ and list them as {\"src\": \"/assets/factory/1.jpg\", \"caption\": \"Clean room\"}. testimonials: real customer feedback only, as {\"quote\": \"...\", \"name\": \"J. Smith\", \"organisation\": \"Lab or company\", \"country\": \"United States\"}. Do not use reviews that describe effects in people. While a list is empty, its home-page section is hidden.",
+  "stats": [{ "value": "20,000+", "label": "Customers served on Alibaba" }],
+  "factoryPhotos": [],
+  "testimonials": []
+}
