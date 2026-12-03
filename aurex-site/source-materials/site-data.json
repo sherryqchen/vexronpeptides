@@ -1,0 +1,1308 @@
+{
+  "products": [
+    {
+      "name": "Semaglutide",
+      "slug": "semaglutide",
+      "cas": "910463-68-2",
+      "variants": [
+        {
+          "sku": "SM02",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "SM05",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "SM10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "SM15",
+          "spec": "15 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "SM20",
+          "spec": "20 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "SM30",
+          "spec": "30 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 3,
+      "reports": [
+        "Mai-2607310874"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "Tirzepatide",
+      "slug": "tirzepatide",
+      "cas": "2023788-19-2",
+      "variants": [
+        {
+          "sku": "TR5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR15",
+          "spec": "15 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR20",
+          "spec": "20 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR30",
+          "spec": "30 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR40",
+          "spec": "40 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR50",
+          "spec": "50 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TR60",
+          "spec": "60mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 9,
+      "reports": [
+        "Mai-2607310834",
+        "Mai-2607310838",
+        "Mai-2607310842"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "Retatrutide",
+      "slug": "retatrutide",
+      "cas": "2381089-83-2",
+      "variants": [
+        {
+          "sku": "RT5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "RT10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "RT15",
+          "spec": "15 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "RT20",
+          "spec": "20 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "RT30",
+          "spec": "30 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 17,
+      "reports": [
+        "Mai-2607310846",
+        "Mai-2607310850"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "MT-2 (Melanotan 2 Acetate)",
+      "slug": "mt-2-melanotan-2-acetate",
+      "cas": "121062-08-6",
+      "variants": [
+        {
+          "sku": "ML10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 22,
+      "reports": [
+        "Mai-2607310866"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "Ipamorelin",
+      "slug": "ipamorelin",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "IP5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "IP10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 23,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "BPC-157",
+      "slug": "bpc-157",
+      "cas": "137525-51-0",
+      "variants": [
+        {
+          "sku": "BC5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "BC10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 25,
+      "reports": [
+        "Mai-2607310870"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "TB-500",
+      "slug": "tb-500",
+      "cas": "77591-33-4",
+      "variants": [
+        {
+          "sku": "BT5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "BT10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 27,
+      "reports": [
+        "Mai-2607310922"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "BPC5mg+TB5mg",
+      "slug": "bpc5mg-tb5mg",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "BB10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 29,
+      "reports": [
+        "Mai-2607310926"
+      ],
+      "category": "Blends"
+    },
+    {
+      "name": "BPC10mg+TB10mg",
+      "slug": "bpc10mg-tb10mg",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "BB20",
+          "spec": "20 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 30,
+      "reports": [],
+      "category": "Blends"
+    },
+    {
+      "name": "AOD-9604",
+      "slug": "aod-9604",
+      "cas": "221231-10-3",
+      "variants": [
+        {
+          "sku": "2AD",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": "暂时没货"
+        },
+        {
+          "sku": "5AD",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 31,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "PT-141",
+      "slug": "pt-141",
+      "cas": "189691-06-3",
+      "variants": [
+        {
+          "sku": "P41",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 36,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Gonadorelin",
+      "slug": "gonadorelin",
+      "cas": "33515-09-2",
+      "variants": [
+        {
+          "sku": "GND2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 37,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "DSIP (Delta sleep-inducing peptide)",
+      "slug": "dsip-delta-sleep-inducing-peptide",
+      "cas": "62568-57-4",
+      "variants": [
+        {
+          "sku": "DS2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "DS5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "DS15",
+          "spec": "15 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 38,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Triptorelin",
+      "slug": "triptorelin",
+      "cas": "57773-63-4",
+      "variants": [
+        {
+          "sku": "TRI2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 41,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Selank",
+      "slug": "selank",
+      "cas": "129954-34-3",
+      "variants": [
+        {
+          "sku": "SK5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "SK10",
+          "spec": "10mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 42,
+      "reports": [
+        "Mai-2607310882"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "Oxytocin",
+      "slug": "oxytocin",
+      "cas": "50-56-6",
+      "variants": [
+        {
+          "sku": "OT2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": "每盒送2瓶AA水，需配我们的AA水才可完全溶解"
+        }
+      ],
+      "sourceRow": 44,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Epitalon",
+      "slug": "epitalon",
+      "cas": "307297-39-8",
+      "variants": [
+        {
+          "sku": "ET10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "ET50",
+          "spec": "50mg*10vials, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 45,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "ACE-031",
+      "slug": "ace-031",
+      "cas": "1621169-52-5",
+      "variants": [
+        {
+          "sku": "AE1",
+          "spec": "1 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 47,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Adipotide",
+      "slug": "adipotide",
+      "cas": "859216-15-2",
+      "variants": [
+        {
+          "sku": "AP2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "AP5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 49,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Semax",
+      "slug": "semax",
+      "cas": "80714-61-0",
+      "variants": [
+        {
+          "sku": "XA5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "XA10",
+          "spec": "10mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 51,
+      "reports": [
+        "Mai-2607310886"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "SS-31",
+      "slug": "ss-31",
+      "cas": "736992-21-5",
+      "variants": [
+        {
+          "sku": "2S10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "2S50",
+          "spec": "50 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 53,
+      "reports": [
+        "Mai-2607310914"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "GHRP-2",
+      "slug": "ghrp-2",
+      "cas": "158861-67-7",
+      "variants": [
+        {
+          "sku": "G25",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": "只能用纯水或者我们的WA10以及AA水"
+        },
+        {
+          "sku": "G210",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": "只能用纯水或者我们的WA10以及AA水"
+        }
+      ],
+      "sourceRow": 55,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "GHRP-6",
+      "slug": "ghrp-6",
+      "cas": "87616-84-0",
+      "variants": [
+        {
+          "sku": "G65",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "G610",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 57,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "CJC-1295 no dac",
+      "slug": "cjc-1295-no-dac",
+      "cas": "863288-34-0",
+      "variants": [
+        {
+          "sku": "CND2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "CND5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "CND10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 59,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "CJC-1295 dac",
+      "slug": "cjc-1295-dac",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "CD2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "CD5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 62,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "MGF",
+      "slug": "mgf",
+      "cas": "12020-86-9",
+      "variants": [
+        {
+          "sku": "FM2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 64,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "PEG MGF",
+      "slug": "peg-mgf",
+      "cas": "108174-48-7",
+      "variants": [
+        {
+          "sku": "FMP2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 65,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Sermorelin",
+      "slug": "sermorelin",
+      "cas": "86168-78-7",
+      "variants": [
+        {
+          "sku": "SMO2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": "200支起订，时间10天"
+        },
+        {
+          "sku": "SMO5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 66,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "GDF-8",
+      "slug": "gdf-8",
+      "cas": "271597-12-7",
+      "variants": [
+        {
+          "sku": "F81",
+          "spec": "1 mg/vial, 10vial/kits",
+          "note": "100支起订，时间10天"
+        }
+      ],
+      "sourceRow": 68,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Follistatin",
+      "slug": "follistatin",
+      "cas": "80449-31-6",
+      "variants": [
+        {
+          "sku": "FN1",
+          "spec": "1 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 69,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "IGF-1LR3",
+      "slug": "igf-1lr3",
+      "cas": "946870-92-4",
+      "variants": [
+        {
+          "sku": "IG01",
+          "spec": "0.1 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "IG1",
+          "spec": "1 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 70,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "IGF-DES",
+      "slug": "igf-des",
+      "cas": "67763-96-6",
+      "variants": [
+        {
+          "sku": "IGD",
+          "spec": "0.1 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 72,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Tesamorelin",
+      "slug": "tesamorelin",
+      "cas": "218949-48-5",
+      "variants": [
+        {
+          "sku": "TSM5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TSM10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 73,
+      "reports": [
+        "Mai-2607310878"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "Hexarelin Acetate",
+      "slug": "hexarelin-acetate",
+      "cas": "140703-51-1",
+      "variants": [
+        {
+          "sku": "HX2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "HX5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 75,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "GHK-CU",
+      "slug": "ghk-cu",
+      "cas": "49557-75-7",
+      "variants": [
+        {
+          "sku": "CU50",
+          "spec": "50 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "CU100",
+          "spec": "100 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 77,
+      "reports": [
+        "Mai-2607310858"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "KissPeptin-10",
+      "slug": "kisspeptin-10",
+      "cas": "374675-21-5",
+      "variants": [
+        {
+          "sku": "KS5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "KS10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 79,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Thymalin",
+      "slug": "thymalin",
+      "cas": "63958-90-7",
+      "variants": [
+        {
+          "sku": "TY10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 81,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Thymosin Alpha-1",
+      "slug": "thymosin-alpha-1",
+      "cas": "62304-98-7",
+      "variants": [
+        {
+          "sku": "TA2",
+          "spec": "2 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TA5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "TA10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 82,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "MOTs-c",
+      "slug": "mots-c",
+      "cas": "1627580-64-6",
+      "variants": [
+        {
+          "sku": "MS10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "MS40",
+          "spec": "40mg*10vials, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 85,
+      "reports": [
+        "Mai-2607310862"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "FOXO4",
+      "slug": "foxo4",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "F410",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": "100支起订，时间10天"
+        }
+      ],
+      "sourceRow": 87,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "LL37",
+      "slug": "ll37",
+      "cas": "154947-66-7",
+      "variants": [
+        {
+          "sku": "375",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": "100支起订，时间10天"
+        }
+      ],
+      "sourceRow": 88,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "GLP-1",
+      "slug": "glp-1",
+      "cas": "87805-34-3",
+      "variants": [
+        {
+          "sku": "GP",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": "100支起订，时间10天"
+        }
+      ],
+      "sourceRow": 91,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Glutathione",
+      "slug": "glutathione",
+      "cas": "70-18-8",
+      "variants": [
+        {
+          "sku": "GTT",
+          "spec": "1500mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 92,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Cagrilintide",
+      "slug": "cagrilintide",
+      "cas": "1415456-99-3",
+      "variants": [
+        {
+          "sku": "CGL5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "CGL10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": "预定，20盒起步"
+        }
+      ],
+      "sourceRow": 102,
+      "reports": [
+        "Mai-2607310902"
+      ],
+      "category": "Peptides"
+    },
+    {
+      "name": "Ara-290",
+      "slug": "ara-290",
+      "cas": "1208243-50-8",
+      "variants": [
+        {
+          "sku": "RA10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 104,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Snap-8",
+      "slug": "snap-8",
+      "cas": "868844-74-0",
+      "variants": [
+        {
+          "sku": "NP810",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 105,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Mazdutide",
+      "slug": "mazdutide",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "MDT5",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        },
+        {
+          "sku": "MDT10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 106,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "KPV",
+      "slug": "kpv",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "KPV",
+          "spec": "5 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 108,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Survodutide",
+      "slug": "survodutide",
+      "cas": "2805997-46-8",
+      "variants": [
+        {
+          "sku": "SUR10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 111,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "Cagrilintide 5mg + Semaglutide 5mg",
+      "slug": "cagrilintide-5mg-semaglutide-5mg",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "CS10",
+          "spec": "10 mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 112,
+      "reports": [],
+      "category": "Blends"
+    },
+    {
+      "name": "Glow BPC-157 10mg + GHK-CU 50mg + TB500 10mg",
+      "slug": "glow-bpc-157-10mg-ghk-cu-50mg-tb500-10mg",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "BBG70",
+          "spec": "70mg/vial, 10vial/kits",
+          "note": ""
+        }
+      ],
+      "sourceRow": 113,
+      "reports": [],
+      "category": "Blends"
+    },
+    {
+      "name": "Triptorelin Acetate/GnRH Triptorelin",
+      "slug": "triptorelin-acetate-gnrh-triptorelin",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "TRI2",
+          "spec": "2mg*10vials",
+          "note": "200支起订，时间10天"
+        }
+      ],
+      "sourceRow": 119,
+      "reports": [],
+      "category": "Peptides"
+    },
+    {
+      "name": "HGH Fragment 176-191",
+      "slug": "hgh-fragment-176-191",
+      "cas": "",
+      "variants": [
+        {
+          "sku": "FR2",
+          "spec": "2mg *10 vials",
+          "note": ""
+        },
+        {
+          "sku": "FR5",
+          "spec": "5mg *10 vials",
+          "note": ""
+        }
+      ],
+      "sourceRow": 120,
+      "reports": [],
+      "category": "Peptides"
+    }
+  ],
+  "reports": [
+    {
+      "sku": "RT10",
+      "id": "Mai-2607310846",
+      "client": "Mai-peptides",
+      "sample": "RT10 10mg",
+      "purity": "99.70%",
+      "identity": "GLP RT",
+      "lot": "Green Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310846-RT10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1fc0BJ_2JX9JBV7JYHfmOmon6mzZ4GCMK/view?usp=drivesdk"
+    },
+    {
+      "sku": "RT30",
+      "id": "Mai-2607310850",
+      "client": "Mai-peptides",
+      "sample": "RT30 30mg",
+      "purity": "99.92%",
+      "identity": "GLP RT",
+      "lot": "Black Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310850-RT30.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1Thkd0bQZ2FQEzukO41FZVzSeynm-bgjH/view?usp=drivesdk"
+    },
+    {
+      "sku": "RT60",
+      "id": "Mai-2607310854",
+      "client": "Mai-peptides",
+      "sample": "RT60 60mg",
+      "purity": "99.96%",
+      "identity": "GLP RT",
+      "lot": "Grey Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310854-RT60.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1K46PhH65_n83gHtZIyHKELzHJvIwocLh/view?usp=drivesdk"
+    },
+    {
+      "sku": "CU100",
+      "id": "Mai-2607310858",
+      "client": "Mai-peptides",
+      "sample": "CU100 100mg",
+      "purity": "99.98%",
+      "identity": "GHK-Cu",
+      "lot": "Purple Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310858-CU100.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1y-F7KSRZTbXFq5NV__TBPhA4-E2bPwka/view?usp=drivesdk"
+    },
+    {
+      "sku": "MS10",
+      "id": "Mai-2607310862",
+      "client": "Mai-peptides",
+      "sample": "MOTS-c 10mg",
+      "purity": "99.90%",
+      "identity": "MOTS-C",
+      "lot": "Purple Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310862-MS10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1A7YH3GpKMbSspAFi7WJmhPCdjQAxMOQ2/view?usp=drivesdk"
+    },
+    {
+      "sku": "ML10",
+      "id": "Mai-2607310866",
+      "client": "Mai-peptides",
+      "sample": "ML10 10mg",
+      "purity": "99.97%",
+      "identity": "Melanotan-II",
+      "lot": "Yellow Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310866-ML10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1kqd2m8OFGEs1j46aMQaMA_h0M6nWAUWF/view?usp=drivesdk"
+    },
+    {
+      "sku": "BC10",
+      "id": "Mai-2607310870",
+      "client": "Mai-peptides",
+      "sample": "BC10 10mg",
+      "purity": "99.90%",
+      "identity": "BPC-157",
+      "lot": "Blue Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310870-BC10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1QsW0ApGMhOl0azqkb44ybjcssT9OGrcC/view?usp=drivesdk"
+    },
+    {
+      "sku": "SM10",
+      "id": "Mai-2607310874",
+      "client": "Mai-peptides",
+      "sample": "SM10 10mg",
+      "purity": "99.86%",
+      "identity": "GLP SM",
+      "lot": "Blue Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310874-SM10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1ekD9ThUtumdhBbYmTCWJ5RKupAN_3Mh_/view?usp=drivesdk"
+    },
+    {
+      "sku": "TSM10",
+      "id": "Mai-2607310878",
+      "client": "Mai-peptides",
+      "sample": "TSM10 10mg",
+      "purity": "99.78%",
+      "identity": "Tesamorelin",
+      "lot": "Black Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310878-TSM10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/151IlypAAXJBscGiq8UiSxwu5u8QDPt72/view?usp=drivesdk"
+    },
+    {
+      "sku": "SK10",
+      "id": "Mai-2607310882",
+      "client": "Mai-peptides",
+      "sample": "SK10 10mg",
+      "purity": "99.95%",
+      "identity": "Selank",
+      "lot": "Black Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310882-SK10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1ac7vT67DOxUmKyfPE7gKNMq39eBkTEY_/view?usp=drivesdk"
+    },
+    {
+      "sku": "XA10",
+      "id": "Mai-2607310886",
+      "client": "Mai-peptides",
+      "sample": "XA10 10mg",
+      "purity": "99.56%",
+      "identity": "Semax",
+      "lot": "Red Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310886-XA10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1chblx5YfNDVloYuR-mWYFztQIdVU2_Ki/view?usp=drivesdk"
+    },
+    {
+      "sku": "50AM",
+      "id": "Mai-2607310894",
+      "client": "Mai-peptides",
+      "sample": "50AM 50mg",
+      "purity": "99.92%",
+      "identity": "5-Amino 1MQ",
+      "lot": "Orange Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310894-50AM.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1gMJVtTc_NhjknZYQ3ChJN-ZZ4DCJ_lAY/view?usp=drivesdk"
+    },
+    {
+      "sku": "KPV10",
+      "id": "Mai-2607310898",
+      "client": "Mai-peptides",
+      "sample": "KPV 10mg",
+      "purity": "99.66%",
+      "identity": "KPV",
+      "lot": "Blue Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310898-KPV10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1F5gs7ylijMt7O9bWo8q2v15sTrscJLHm/view?usp=drivesdk"
+    },
+    {
+      "sku": "CGL5",
+      "id": "Mai-2607310902",
+      "client": "Mai-peptides",
+      "sample": "CGL5 5mg",
+      "purity": "99.86%",
+      "identity": "Cagrilintide",
+      "lot": "Blue Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310902-CGL5.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1bmbKqJfjJ5t8CGIdwg2_DsY2SmBSxQrP/view?usp=drivesdk"
+    },
+    {
+      "sku": "2S10",
+      "id": "Mai-2607310914",
+      "client": "Mai-peptides",
+      "sample": "2310 10mg",
+      "purity": "99.92%",
+      "identity": "SS-31",
+      "lot": "Black Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310914-2S10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1EB7F9lya4AXCBhUwaZomF8RLj45HGibq/view?usp=drivesdk"
+    },
+    {
+      "sku": "NJ500",
+      "id": "Mai-2607310918",
+      "client": "Mai-peptides",
+      "sample": "NJ500 500mg",
+      "purity": "99.95%",
+      "identity": "NAD+",
+      "lot": "Blue Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310918-NJ500.pdf",
+      "driveUrl": "https://drive.google.com/file/d/14E1WmjMoIXuSdOVWSF-Xw-hdEOx5q0M4/view?usp=drivesdk"
+    },
+    {
+      "sku": "BT10",
+      "id": "Mai-2607310922",
+      "client": "Mai-peptides",
+      "sample": "BT10 10mg",
+      "purity": "99.21%",
+      "identity": "Thymosin Beta-4",
+      "lot": "Yellow Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310922-BT10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1WG64_hAGkEycwnEvPs2QncQdgx6K_xvO/view?usp=drivesdk"
+    },
+    {
+      "sku": "BB10",
+      "id": "Mai-2607310926",
+      "client": "Mai-peptides",
+      "sample": "BB10 10mg",
+      "purity": "99.70%",
+      "identity": "Thymosin Beta-4/BPC-157",
+      "lot": "Grey Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310926-BB10.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1n28U-NC5BXu-Q33YyS-fT-Sf6c6LnuQa/view?usp=drivesdk"
+    },
+    {
+      "sku": "TR20",
+      "id": "Mai-2607310834",
+      "client": "Mai-peptides",
+      "sample": "TR20 20mg",
+      "purity": "99.98%",
+      "identity": "GLP TZ",
+      "lot": "Yellow Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310834-TR20.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1kDc9lOQ1In-tBaTuaNONM7BuTYD6ST5p/view?usp=drivesdk"
+    },
+    {
+      "sku": "TR30",
+      "id": "Mai-2607310838",
+      "client": "Mai-peptides",
+      "sample": "TR30 30mg",
+      "purity": "99.95%",
+      "identity": "GLP TZ",
+      "lot": "Grey Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310838-TR30.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1Jy1nkotg2eL_YFDQPQAmRwXgEh4nwzyM/view?usp=drivesdk"
+    },
+    {
+      "sku": "TR60",
+      "id": "Mai-2607310842",
+      "client": "Mai-peptides",
+      "sample": "TR60 60mg",
+      "purity": "99.93%",
+      "identity": "GLP TZ",
+      "lot": "Light Green Cap",
+      "reported": "8/5/2026",
+      "file": "/assets/reports/Mai-2607310842-TR60.pdf",
+      "driveUrl": "https://drive.google.com/file/d/1GsM1YjlxLIfZaDVVG5dZvAIAMSo97G7T/view?usp=drivesdk"
+    }
+  ],
+  "contact": {
+    "email": "heididahl550@gmail.com",
+    "whatsapp": ""
+  }
+}

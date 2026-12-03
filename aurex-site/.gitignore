@@ -1,0 +1,10 @@
+node_modules/
+source-materials/*.xls
+source-materials/*.xlsx
+.DS_Store
+.sites-local/
+qa/
+.wrangler/
+.dev.vars
+.env
+.env.*
