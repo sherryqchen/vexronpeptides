@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "build": "npm --prefix aurex-site run build",
-    "dev": "npm --prefix aurex-site run dev",
-    "start": "npm --prefix aurex-site run dev",
-    "test": "npm --prefix aurex-site run test"
+    "build": "npm --prefix vexronpeptides-site run build",
+    "dev": "npm --prefix vexronpeptides-site run dev",
+    "start": "npm --prefix vexronpeptides-site run dev",
+    "test": "npm --prefix vexronpeptides-site run test"
   }
 }
