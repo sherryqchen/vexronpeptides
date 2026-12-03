@@ -1,0 +1,11 @@
+{
+  "name": "vexronpeptides",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "npm --prefix aurex-site run build",
+    "dev": "npm --prefix aurex-site run dev",
+    "start": "npm --prefix aurex-site run dev",
+    "test": "npm --prefix aurex-site run test"
+  }
+}
