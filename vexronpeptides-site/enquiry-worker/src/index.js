@@ -1,4 +1,4 @@
-// VexronPeptides enquiry endpoint: receives the website's quote / partnership form
+// Vexron Peptides enquiry endpoint: receives the website's quote / partnership form
 // and emails it to the sales inbox through Cloudflare Email Service.
 
 import policy from '../../source-materials/sales-policy.json' with { type: 'json' };
@@ -47,7 +47,7 @@ export function validate(input) {
 
 export function compose({ mode, fields: f, items, flags = [] }) {
   const partner = mode === 'partner';
-  const subject = `VexronPeptides ${partner ? 'Partnership' : 'Quote'} enquiry: ${f.company} (${f.country})`;
+  const subject = `Vexron Peptides ${partner ? 'Partnership' : 'Quote'} enquiry: ${f.company} (${f.country})`;
   const rows = [
     ['Name', f.name], ['Email', f.email], ['Company', f.company], ['Country / region', f.country],
     ...(partner ? [['Type', f.type || '—'], ['Company website', f.website], ['Terms of Sale', `Accepted (version ${policy.termsLastUpdated})`]]
@@ -114,7 +114,7 @@ export default {
     try {
       const receipt = await env.EMAIL.send({
         to: env.TO_EMAIL,
-        from: { email: env.FROM_EMAIL, name: 'VexronPeptides Website' },
+        from: { email: env.FROM_EMAIL, name: 'Vexron Peptides Website' },
         replyTo: parsed.fields.email,
         subject, text, html,
       });

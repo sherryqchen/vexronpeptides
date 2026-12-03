@@ -24,20 +24,21 @@ if($('#product-search')){
  query.value=(params.get('q')||'').slice(0,160);
  if([...select.options].some(o=>o.value===params.get('filter')))select.value=params.get('filter');
  if([...sort.options].some(o=>o.value===params.get('sort')))sort.value=params.get('sort');
+ const classIds=all('[data-class-filter]').map(b=>b.dataset.classFilter);let cls=classIds.includes(params.get('class'))?params.get('class'):'';
  function filter(){
   const q=query.value.trim().toLowerCase(),type=select.value;let n=0;
-  cards.forEach(c=>{const visible=c.dataset.search.includes(q)&&(type==='all'||type==='reports'&&c.dataset.report==='true'||c.dataset.category===type);c.hidden=!visible;if(visible)n++});
+  cards.forEach(c=>{const visible=c.dataset.search.includes(q)&&(!cls||(c.dataset.class||'').split(' ').includes(cls))&&(type==='all'||type==='reports'&&c.dataset.report==='true'||c.dataset.category===type);c.hidden=!visible;if(visible)n++});
   $('#product-count').textContent=`${n} of ${cards.length} products`;$('#product-empty').hidden=n>0;
-  $('#clear-search').hidden=!q&&type==='all'&&sort.value==='source';
+  $('#clear-search').hidden=!q&&!cls&&type==='all'&&sort.value==='source';all('[data-class-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.classFilter===cls)));
   all('[data-filter]').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.filter===type)));
-  const url=new URL(location.href);for(const [key,value,blank] of [['q',query.value.trim(),''],['filter',type,'all'],['sort',sort.value,'source']]){if(value===blank)url.searchParams.delete(key);else url.searchParams.set(key,value);}
+  const url=new URL(location.href);for(const [key,value,blank] of [['q',query.value.trim(),''],['filter',type,'all'],['sort',sort.value,'source'],['class',cls,'']]){if(value===blank)url.searchParams.delete(key);else url.searchParams.set(key,value);}
   try{history.replaceState(null,'',url);}catch{}
  }
  function reorder(){const order=sort.value;const list=order==='source'?original:[...cards].sort((a,b)=>{if(order.startsWith('price')){const d=Number(a.dataset.price)-Number(b.dataset.price);return order==='price-asc'?d:-d;}const v=a.querySelector('h3').textContent.localeCompare(b.querySelector('h3').textContent);return order==='az'?v:-v;});list.forEach(c=>$('#product-grid').append(c));filter();}
- function reset(){query.value='';select.value='all';sort.value='source';reorder();query.focus();}
+ function reset(){cls='';query.value='';select.value='all';sort.value='source';reorder();query.focus();}
  query.addEventListener('input',filter);select.addEventListener('change',filter);sort.addEventListener('change',reorder);
  $('#reset-products').addEventListener('click',reset);$('#clear-search').addEventListener('click',reset);
- all('[data-filter]').forEach(b=>b.addEventListener('click',()=>{select.value=b.dataset.filter;filter();}));reorder();
+ all('[data-filter]').forEach(b=>b.addEventListener('click',()=>{select.value=b.dataset.filter;filter();}));all('[data-class-filter]').forEach(b=>b.addEventListener('click',()=>{cls=b.dataset.classFilter;filter();}));reorder();
 }
 $('#report-search')?.addEventListener('input',e=>{const q=e.target.value.toLowerCase().trim();let n=0;all('.report-table tbody tr').forEach(row=>{row.hidden=!row.dataset.search.includes(q);if(!row.hidden)n++});$('#report-count').textContent=`${n} report${n===1?'':'s'}`;$('#report-empty').hidden=n>0});
 let siteData;
@@ -55,7 +56,7 @@ renderItems();
 all('[data-partner-type]').forEach(a=>a.addEventListener('click',()=>{$('select[name="type"]').value=a.dataset.partnerType}));
 const form=$('#enquiry-form');
 const formStarted=Date.now();
-function composeEnquiry(f){const partner=f.dataset.mode==='partner',d=new FormData(f),v=k=>String(d.get(k)||'').trim();const subject=partner?'VexronPeptides partnership enquiry':'VexronPeptides procurement enquiry';const lines=[subject,'',`Name: ${v('name')}`,`Email: ${v('email')}`,`Company: ${v('company')}`,`Country / region: ${v('country')}`];if(partner){lines.push(`Type: ${v('type')}`,`Company website: ${v('website')}`)}else{lines.push(`Estimated quantity: ${v('quantity')||'To discuss'}`,'','Selected specifications:',...(items.length?items.map(i=>`${i.name} | ${i.sku} | ${i.spec}${typeof i.price==='number'?` | ${money(i.price)}/kit listed`:''}`):['See requirements below']));}lines.push('',partner?'Proposal:':'Research application and requirements:',v('message'));return {subject,body:lines.join('\n'),partner,v};}
+function composeEnquiry(f){const partner=f.dataset.mode==='partner',d=new FormData(f),v=k=>String(d.get(k)||'').trim();const subject=partner?'Vexron Peptides partnership enquiry':'Vexron Peptides procurement enquiry';const lines=[subject,'',`Name: ${v('name')}`,`Email: ${v('email')}`,`Company: ${v('company')}`,`Country / region: ${v('country')}`];if(partner){lines.push(`Type: ${v('type')}`,`Company website: ${v('website')}`)}else{lines.push(`Estimated quantity: ${v('quantity')||'To discuss'}`,'','Selected specifications:',...(items.length?items.map(i=>`${i.name} | ${i.sku} | ${i.spec}${typeof i.price==='number'?` | ${money(i.price)}/kit listed`:''}`):['See requirements below']));}lines.push('',partner?'Proposal:':'Research application and requirements:',v('message'));return {subject,body:lines.join('\n'),partner,v};}
 function legacyCopy(text){const t=document.createElement('textarea');t.value=text;t.setAttribute('readonly','');t.style.cssText='position:fixed;top:0;left:-9999px;opacity:0';document.body.append(t);t.select();let ok=false;try{ok=document.execCommand('copy');}catch{}t.remove();return ok;}
 async function copyText(text,status,done){try{await navigator.clipboard.writeText(text);status.textContent=done;}catch{if(legacyCopy(text)){status.textContent=done;return;}status.textContent='Copy is unavailable here. Select the text and copy it with your keyboard or device menu.';}}
 function showSendError(message){$('#email-result-copy').textContent=message;$('#email-result').hidden=false;$('#email-result').focus({preventScroll:true});$('#email-result').scrollIntoView({behavior:'smooth',block:'center'});}
@@ -89,3 +90,6 @@ function applyCurrency(){
 }
 document.querySelectorAll('.currency-select').forEach(s=>s.addEventListener('change',()=>{currency=s.value;try{localStorage.setItem('vexronpeptides-currency',currency);}catch{}applyCurrency();}));
 if(currency!=='USD')applyCurrency();else document.querySelectorAll('.currency-select').forEach(s=>{s.value='USD';});
+
+// Count up the home stats once they scroll into view (final values are already in the HTML).
+{const els=all('[data-count]');if(els.length&&'IntersectionObserver' in window&&!matchMedia('(prefers-reduced-motion: reduce)').matches){const io=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;io.unobserve(e.target);const el=e.target,txt=el.textContent,m=txt.match(/[\d,]+/);if(!m)return;const end=Number(m[0].replace(/,/g,'')),t0=performance.now(),fmt=n=>txt.replace(m[0],Math.round(n).toLocaleString('en-US'));const step=t=>{const k=Math.min(1,(t-t0)/1100);el.textContent=fmt(end*(1-Math.pow(1-k,3)));if(k<1)requestAnimationFrame(step);else el.textContent=txt;};requestAnimationFrame(step);}),{threshold:.6});els.forEach(el=>io.observe(el));}}

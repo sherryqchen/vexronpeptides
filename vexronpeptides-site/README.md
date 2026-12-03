@@ -1,4 +1,4 @@
-# VexronPeptides website
+# Vexron Peptides website
 
 English B2B website with home, searchable catalogue, generated product details, quality document library, partnership page and email enquiry workflow.
 
@@ -22,7 +22,7 @@ Google Drive folder: https://drive.google.com/drive/folders/1SJjZkF0KWDBId54uQVl
 - Retail prices come from the workbook column 'Retail Price($) <10kits' (USD per kit of 10 vials, orders under 10 kits) and are stored per specification as `price` in `source-materials/site-data.json`. Prices are matched by product row, not SKU alone, because TRI2 appears on two products with different prices.
 - Medical efficacy copy and unsupported platform payment claims are not imported.
 - Shipping screenshots contain partial shipment identifiers and are not published as testimonials. No creator testimonials or certifications were fabricated.
-- Supplied COAs name Mai-peptides as client. The site retains this attribution. Report links are exact filename-SKU matches, not verification of VexronPeptides inventory or the offered batch. Unmatched report SKUs remain in the library only.
+- Supplied COAs name Mai-peptides as client. The site retains this attribution. Report links are exact filename-SKU matches, not verification of Vexron Peptides inventory or the offered batch. Unmatched report SKUs remain in the library only.
 
 ## What works
 
@@ -44,10 +44,10 @@ Dependency-free static generation and native browser JavaScript, chosen for the 
 
 `source-materials/sales-policy.json` holds the Terms of Sale date, the restricted destinations, the accepted organisation types and the free-email domains that trigger extra verification. The site build and the enquiry Worker both read it, so a change there updates the Terms page (`/terms/`), the country list and the server-side checks together. Redeploy the Worker after changing it.
 
-- The quote form only accepts listed organisation types, requires role, organisation website, research-use confirmation and Terms acceptance, and hides restricted destinations. The Worker enforces the same rules.
-- Each enquiry email lists verification flags (free email domain, no EIN/registration number, email domain not matching the website) for manual checking before a quotation.
+- The quote form asks for name, work email, organisation, shipping country and research requirements (quantity optional) plus privacy consent, and hides restricted destinations. The partnership form also requires the company website and Terms of Sale acceptance. The Worker enforces the same rules and rejects restricted destinations.
+- Each enquiry email lists verification flags (currently: free email domain) for manual checking of the organisation before a quotation.
 - `legalReviewed` is `false`: the Terms text and the restricted-destination list (currently U.S.-embargoed Cuba, Iran, North Korea, Syria and the Crimea/Donetsk/Luhansk regions) are a starting point and must be reviewed by a U.S. lawyer.
 
 - Creator/influencer collaboration and referral codes (`?ref=`) were removed: the partnership page is for research-sector distributors only, and the site no longer stores or sends referral codes.
 
-- Product images: `python3 scripts/make_vials.py` (needs Pillow) prints each product's VexronPeptides label onto the AI-generated blank vial photo `source-materials/vial-base.png` and writes `dist/assets/vials/<slug>.webp`. Run it after adding or renaming products; label box and crop are in `source-materials/vial-base.json`.
+- Product images: `python3 scripts/make_vials.py` (needs Pillow) prints each product's Vexron Peptides label onto the AI-generated blank vial photo `source-materials/vial-base.png` and writes `dist/assets/vials/<slug>.webp`. Run it after adding or renaming products; label box and crop are in `source-materials/vial-base.json`.

@@ -1,4 +1,4 @@
-"""Product vial images: composite each product's VexronPeptides label onto the AI-generated
+"""Product vial images: composite each product's Vexron Peptides label onto the AI-generated
 blank vial photo (source-materials/vial-base.png). Output: dist/assets/vials/<slug>.webp
 
 Run: python3 scripts/make_vials.py   (needs Pillow)

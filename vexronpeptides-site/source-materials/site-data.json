@@ -7,37 +7,37 @@
       "variants": [
         {
           "sku": "SM02",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 45
         },
         {
           "sku": "SM05",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 50
         },
         {
           "sku": "SM10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 65
         },
         {
           "sku": "SM15",
-          "spec": "15 mg/vial, 10vial/kits",
+          "spec": "15 mg/vial · 10 vials/kit",
           "note": "",
           "price": 80
         },
         {
           "sku": "SM20",
-          "spec": "20 mg/vial, 10vial/kits",
+          "spec": "20 mg/vial · 10 vials/kit",
           "note": "",
           "price": 100
         },
         {
           "sku": "SM30",
-          "spec": "30 mg/vial, 10vial/kits",
+          "spec": "30 mg/vial · 10 vials/kit",
           "note": "",
           "price": 125
         }
@@ -55,49 +55,49 @@
       "variants": [
         {
           "sku": "TR5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 55
         },
         {
           "sku": "TR10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 80
         },
         {
           "sku": "TR15",
-          "spec": "15 mg/vial, 10vial/kits",
+          "spec": "15 mg/vial · 10 vials/kit",
           "note": "",
           "price": 100
         },
         {
           "sku": "TR20",
-          "spec": "20 mg/vial, 10vial/kits",
+          "spec": "20 mg/vial · 10 vials/kit",
           "note": "",
           "price": 120
         },
         {
           "sku": "TR30",
-          "spec": "30 mg/vial, 10vial/kits",
+          "spec": "30 mg/vial · 10 vials/kit",
           "note": "",
           "price": 150
         },
         {
           "sku": "TR40",
-          "spec": "40 mg/vial, 10vial/kits",
+          "spec": "40 mg/vial · 10 vials/kit",
           "note": "",
           "price": 170
         },
         {
           "sku": "TR50",
-          "spec": "50 mg/vial, 10vial/kits",
+          "spec": "50 mg/vial · 10 vials/kit",
           "note": "",
           "price": 190
         },
         {
           "sku": "TR60",
-          "spec": "60mg/vial, 10vial/kits",
+          "spec": "60 mg/vial · 10 vials/kit",
           "note": "",
           "price": 275
         }
@@ -117,31 +117,31 @@
       "variants": [
         {
           "sku": "RT5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 85
         },
         {
           "sku": "RT10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 140
         },
         {
           "sku": "RT15",
-          "spec": "15 mg/vial, 10vial/kits",
+          "spec": "15 mg/vial · 10 vials/kit",
           "note": "",
           "price": 185
         },
         {
           "sku": "RT20",
-          "spec": "20 mg/vial, 10vial/kits",
+          "spec": "20 mg/vial · 10 vials/kit",
           "note": "",
           "price": 230
         },
         {
           "sku": "RT30",
-          "spec": "30 mg/vial, 10vial/kits",
+          "spec": "30 mg/vial · 10 vials/kit",
           "note": "",
           "price": 340
         }
@@ -160,7 +160,7 @@
       "variants": [
         {
           "sku": "ML10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 35
         }
@@ -178,13 +178,13 @@
       "variants": [
         {
           "sku": "IP5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 35
         },
         {
           "sku": "IP10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 70
         }
@@ -200,13 +200,13 @@
       "variants": [
         {
           "sku": "BC5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 45
         },
         {
           "sku": "BC10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 90
         }
@@ -224,13 +224,13 @@
       "variants": [
         {
           "sku": "BT5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 70
         },
         {
           "sku": "BT10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 120
         }
@@ -242,13 +242,13 @@
       "category": "Peptides"
     },
     {
-      "name": "BPC5mg+TB5mg",
+      "name": "BPC-157 5mg + TB-500 5mg",
       "slug": "bpc5mg-tb5mg",
       "cas": "",
       "variants": [
         {
           "sku": "BB10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 100
         }
@@ -260,13 +260,13 @@
       "category": "Blends"
     },
     {
-      "name": "BPC10mg+TB10mg",
+      "name": "BPC-157 10mg + TB-500 10mg",
       "slug": "bpc10mg-tb10mg",
       "cas": "",
       "variants": [
         {
           "sku": "BB20",
-          "spec": "20 mg/vial, 10vial/kits",
+          "spec": "20 mg/vial · 10 vials/kit",
           "note": "",
           "price": 165
         }
@@ -282,13 +282,13 @@
       "variants": [
         {
           "sku": "2AD",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "暂时没货",
           "price": 50
         },
         {
           "sku": "5AD",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 80
         }
@@ -304,7 +304,7 @@
       "variants": [
         {
           "sku": "P41",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 65
         }
@@ -320,7 +320,7 @@
       "variants": [
         {
           "sku": "GND2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 32
         }
@@ -336,19 +336,19 @@
       "variants": [
         {
           "sku": "DS2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 24
         },
         {
           "sku": "DS5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 40
         },
         {
           "sku": "DS15",
-          "spec": "15 mg/vial, 10vial/kits",
+          "spec": "15 mg/vial · 10 vials/kit",
           "note": "",
           "price": 85
         }
@@ -364,7 +364,7 @@
       "variants": [
         {
           "sku": "TRI2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 43
         }
@@ -380,13 +380,13 @@
       "variants": [
         {
           "sku": "SK5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 43
         },
         {
           "sku": "SK10",
-          "spec": "10mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 60
         }
@@ -404,7 +404,7 @@
       "variants": [
         {
           "sku": "OT2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "每盒送2瓶AA水，需配我们的AA水才可完全溶解",
           "price": 35
         }
@@ -420,13 +420,13 @@
       "variants": [
         {
           "sku": "ET10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 34
         },
         {
           "sku": "ET50",
-          "spec": "50mg*10vials, 10vial/kits",
+          "spec": "50 mg/vial · 10 vials/kit",
           "note": "",
           "price": 140
         }
@@ -442,7 +442,7 @@
       "variants": [
         {
           "sku": "AE1",
-          "spec": "1 mg/vial, 10vial/kits",
+          "spec": "1 mg/vial · 10 vials/kit",
           "note": "",
           "price": 188
         }
@@ -461,7 +461,7 @@
       "variants": [
         {
           "sku": "AR50",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 55
         }
@@ -474,13 +474,13 @@
       "variants": [
         {
           "sku": "AP2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 60
         },
         {
           "sku": "AP5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 120
         }
@@ -496,13 +496,13 @@
       "variants": [
         {
           "sku": "XA5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 50
         },
         {
           "sku": "XA10",
-          "spec": "10mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 80
         }
@@ -520,13 +520,13 @@
       "variants": [
         {
           "sku": "2S10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 85
         },
         {
           "sku": "2S50",
-          "spec": "50 mg/vial, 10vial/kits",
+          "spec": "50 mg/vial · 10 vials/kit",
           "note": "",
           "price": 320
         }
@@ -544,13 +544,13 @@
       "variants": [
         {
           "sku": "G25",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "只能用纯水或者我们的WA10以及AA水",
           "price": 35
         },
         {
           "sku": "G210",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "只能用纯水或者我们的WA10以及AA水",
           "price": 48
         }
@@ -566,13 +566,13 @@
       "variants": [
         {
           "sku": "G65",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 35
         },
         {
           "sku": "G610",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 48
         }
@@ -582,25 +582,25 @@
       "category": "Peptides"
     },
     {
-      "name": "CJC-1295 no dac",
+      "name": "CJC-1295 (no DAC)",
       "slug": "cjc-1295-no-dac",
       "cas": "863288-34-0",
       "variants": [
         {
           "sku": "CND2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 45
         },
         {
           "sku": "CND5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 75
         },
         {
           "sku": "CND10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 130
         }
@@ -610,19 +610,19 @@
       "category": "Peptides"
     },
     {
-      "name": "CJC-1295 dac",
+      "name": "CJC-1295 (with DAC)",
       "slug": "cjc-1295-dac",
       "cas": "",
       "variants": [
         {
           "sku": "CD2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 68
         },
         {
           "sku": "CD5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 130
         }
@@ -638,7 +638,7 @@
       "variants": [
         {
           "sku": "FM2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 34
         }
@@ -654,7 +654,7 @@
       "variants": [
         {
           "sku": "FMP2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 75
         }
@@ -670,13 +670,13 @@
       "variants": [
         {
           "sku": "SMO2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "200支起订，时间10天",
           "price": 42
         },
         {
           "sku": "SMO5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 60
         }
@@ -692,7 +692,7 @@
       "variants": [
         {
           "sku": "F81",
-          "spec": "1 mg/vial, 10vial/kits",
+          "spec": "1 mg/vial · 10 vials/kit",
           "note": "100支起订，时间10天",
           "price": 170
         }
@@ -708,7 +708,7 @@
       "variants": [
         {
           "sku": "FN1",
-          "spec": "1 mg/vial, 10vial/kits",
+          "spec": "1 mg/vial · 10 vials/kit",
           "note": "",
           "price": 200
         }
@@ -718,19 +718,19 @@
       "category": "Peptides"
     },
     {
-      "name": "IGF-1LR3",
+      "name": "IGF-1 LR3",
       "slug": "igf-1lr3",
       "cas": "946870-92-4",
       "variants": [
         {
           "sku": "IG01",
-          "spec": "0.1 mg/vial, 10vial/kits",
+          "spec": "0.1 mg/vial · 10 vials/kit",
           "note": "",
           "price": 40
         },
         {
           "sku": "IG1",
-          "spec": "1 mg/vial, 10vial/kits",
+          "spec": "1 mg/vial · 10 vials/kit",
           "note": "",
           "price": 180
         }
@@ -746,7 +746,7 @@
       "variants": [
         {
           "sku": "IGD",
-          "spec": "0.1 mg/vial, 10vial/kits",
+          "spec": "0.1 mg/vial · 10 vials/kit",
           "note": "",
           "price": 55
         }
@@ -762,13 +762,13 @@
       "variants": [
         {
           "sku": "TSM5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 100
         },
         {
           "sku": "TSM10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 180
         }
@@ -786,13 +786,13 @@
       "variants": [
         {
           "sku": "HX2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 50
         },
         {
           "sku": "HX5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 75
         }
@@ -802,19 +802,19 @@
       "category": "Peptides"
     },
     {
-      "name": "GHK-CU",
+      "name": "GHK-Cu",
       "slug": "ghk-cu",
       "cas": "49557-75-7",
       "variants": [
         {
           "sku": "CU50",
-          "spec": "50 mg/vial, 10vial/kits",
+          "spec": "50 mg/vial · 10 vials/kit",
           "note": "",
           "price": 45
         },
         {
           "sku": "CU100",
-          "spec": "100 mg/vial, 10vial/kits",
+          "spec": "100 mg/vial · 10 vials/kit",
           "note": "",
           "price": 55
         }
@@ -826,19 +826,19 @@
       "category": "Peptides"
     },
     {
-      "name": "KissPeptin-10",
+      "name": "Kisspeptin-10",
       "slug": "kisspeptin-10",
       "cas": "374675-21-5",
       "variants": [
         {
           "sku": "KS5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 60
         },
         {
           "sku": "KS10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 95
         }
@@ -854,7 +854,7 @@
       "variants": [
         {
           "sku": "TY10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 55
         }
@@ -870,19 +870,19 @@
       "variants": [
         {
           "sku": "TA2",
-          "spec": "2 mg/vial, 10vial/kits",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 55
         },
         {
           "sku": "TA5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 95
         },
         {
           "sku": "TA10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 150
         }
@@ -892,19 +892,19 @@
       "category": "Peptides"
     },
     {
-      "name": "MOTs-c",
+      "name": "MOTS-c",
       "slug": "mots-c",
       "cas": "1627580-64-6",
       "variants": [
         {
           "sku": "MS10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 60
         },
         {
           "sku": "MS40",
-          "spec": "40mg*10vials, 10vial/kits",
+          "spec": "40 mg/vial · 10 vials/kit",
           "note": "",
           "price": 175
         }
@@ -922,7 +922,7 @@
       "variants": [
         {
           "sku": "F410",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "100支起订，时间10天",
           "price": 270
         }
@@ -938,7 +938,7 @@
       "variants": [
         {
           "sku": "375",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "100支起订，时间10天",
           "price": 75
         }
@@ -957,7 +957,7 @@
       "variants": [
         {
           "sku": "MT10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 59.5
         }
@@ -970,7 +970,7 @@
       "variants": [
         {
           "sku": "GP",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "100支起订，时间10天",
           "price": 75
         }
@@ -986,7 +986,7 @@
       "variants": [
         {
           "sku": "GTT",
-          "spec": "1500mg/vial, 10vial/kits",
+          "spec": "1500 mg/vial · 10 vials/kit",
           "note": "",
           "price": 72
         }
@@ -1007,13 +1007,13 @@
       "variants": [
         {
           "sku": "NJ100",
-          "spec": "100 mg/vial, 10vial/kits",
+          "spec": "100 mg/vial · 10 vials/kit",
           "note": "",
           "price": 48
         },
         {
           "sku": "NJ500",
-          "spec": "500 mg/vial, 10vial/kits",
+          "spec": "500 mg/vial · 10 vials/kit",
           "note": "",
           "price": 85
         }
@@ -1045,7 +1045,7 @@
       "variants": [
         {
           "sku": "CBL60",
-          "spec": "60mg *6 vials",
+          "spec": "60 mg/vial · 6 vials/kit",
           "note": "",
           "price": 65
         }
@@ -1074,13 +1074,13 @@
       "variants": [
         {
           "sku": "CGL5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 140
         },
         {
           "sku": "CGL10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "预定，20盒起步",
           "price": 270
         }
@@ -1098,7 +1098,7 @@
       "variants": [
         {
           "sku": "RA10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 58
         }
@@ -1114,7 +1114,7 @@
       "variants": [
         {
           "sku": "NP810",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 45
         }
@@ -1130,13 +1130,13 @@
       "variants": [
         {
           "sku": "MDT5",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 87
         },
         {
           "sku": "MDT10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 140
         }
@@ -1152,7 +1152,7 @@
       "variants": [
         {
           "sku": "KPV",
-          "spec": "5 mg/vial, 10vial/kits",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 80
         }
@@ -1171,7 +1171,7 @@
       "variants": [
         {
           "sku": "LC216",
-          "spec": "10 ml/vial, 10vial/kits",
+          "spec": "10 mL/vial · 10 vials/kit",
           "note": "",
           "price": 90
         }
@@ -1184,7 +1184,7 @@
       "variants": [
         {
           "sku": "SUR10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 270
         }
@@ -1200,7 +1200,7 @@
       "variants": [
         {
           "sku": "CS10",
-          "spec": "10 mg/vial, 10vial/kits",
+          "spec": "10 mg/vial · 10 vials/kit",
           "note": "",
           "price": 240
         }
@@ -1210,13 +1210,13 @@
       "category": "Blends"
     },
     {
-      "name": "Glow BPC-157 10mg + GHK-CU 50mg + TB500 10mg",
+      "name": "Glow: BPC-157 10mg + GHK-Cu 50mg + TB-500 10mg",
       "slug": "glow-bpc-157-10mg-ghk-cu-50mg-tb500-10mg",
       "cas": "",
       "variants": [
         {
           "sku": "BBG70",
-          "spec": "70mg/vial, 10vial/kits",
+          "spec": "70 mg/vial · 10 vials/kit",
           "note": "",
           "price": 230
         }
@@ -1232,7 +1232,7 @@
       "variants": [
         {
           "sku": "TRI2",
-          "spec": "2mg*10vials",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "200支起订，时间10天",
           "price": 30
         }
@@ -1248,13 +1248,13 @@
       "variants": [
         {
           "sku": "FR2",
-          "spec": "2mg *10 vials",
+          "spec": "2 mg/vial · 10 vials/kit",
           "note": "",
           "price": 50
         },
         {
           "sku": "FR5",
-          "spec": "5mg *10 vials",
+          "spec": "5 mg/vial · 10 vials/kit",
           "note": "",
           "price": 85
         }
@@ -1273,13 +1273,13 @@
       "variants": [
         {
           "sku": "WA3",
-          "spec": "3 ml/vial, 10vial/kits",
+          "spec": "3 mL/vial · 10 vials/kit",
           "note": "",
           "price": 5
         },
         {
           "sku": "WA10",
-          "spec": "10 ml/vial, 10vial/kits",
+          "spec": "10 mL/vial · 10 vials/kit",
           "note": "",
           "price": 10
         }
@@ -1295,13 +1295,13 @@
       "variants": [
         {
           "sku": "BA3",
-          "spec": "3 ml/vial, 10vial/kits",
+          "spec": "3 mL/vial · 10 vials/kit",
           "note": "",
           "price": 5
         },
         {
           "sku": "BA10",
-          "spec": "10 ml/vial, 10vial/kits",
+          "spec": "10 mL/vial · 10 vials/kit",
           "note": "",
           "price": 10
         }
@@ -1317,7 +1317,7 @@
       "variants": [
         {
           "sku": "AA3",
-          "spec": "3 ml/vial, 10vial/kits",
+          "spec": "3 mL/vial · 10 vials/kit",
           "note": "",
           "price": 5
         }
