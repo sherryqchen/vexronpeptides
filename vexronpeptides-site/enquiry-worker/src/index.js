@@ -28,7 +28,7 @@ export function validate(input) {
   if (!EMAIL_RE.test(f.email)) return { error: 'Please enter a valid email address.' };
   if (input.consent !== true) return { error: 'Please confirm consent to share your details.' };
   const items = (Array.isArray(input.items) ? input.items : []).slice(0, MAX_ITEMS)
-    .map((i) => ({ name: oneLine(i?.name, 120), sku: oneLine(i?.sku, 60), spec: oneLine(i?.spec, 160) }))
+    .map((i) => ({ name: oneLine(i?.name, 120), sku: oneLine(i?.sku, 60), spec: oneLine(i?.spec, 160), price: Number.isFinite(i?.price) && i.price > 0 && i.price < 100000 ? Math.round(i.price * 100) / 100 : null }))
     .filter((i) => i.name && i.sku);
   return { mode, fields: f, items };
 }
@@ -44,13 +44,13 @@ export function compose({ mode, fields: f, items }) {
   const text = [
     subject, '',
     ...rows.map(([k, v]) => `${k}: ${v}`),
-    ...(partner ? [] : ['', 'Selected specifications:', ...(items.length ? items.map((i) => `- ${i.name} | ${i.sku} | ${i.spec}`) : ['(none selected)'])]),
+    ...(partner ? [] : ['', 'Selected specifications:', ...(items.length ? items.map((i) => `- ${i.name} | ${i.sku} | ${i.spec}${i.price ? ` | $${i.price}/kit listed` : ''}`) : ['(none selected)'])]),
     '', partner ? 'Proposal:' : 'Requirements:', f.message, '',
     'Reply to this email to answer the customer directly.',
   ].join('\n');
   const html = `<h2 style="font-family:sans-serif">${esc(subject)}</h2>
 <table style="font-family:sans-serif;border-collapse:collapse">${rows.map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#555">${esc(k)}</td><td style="padding:4px 0"><strong>${esc(v)}</strong></td></tr>`).join('')}</table>
-${partner ? '' : `<h3 style="font-family:sans-serif">Selected specifications</h3>${items.length ? `<ul style="font-family:sans-serif">${items.map((i) => `<li>${esc(i.name)} — ${esc(i.sku)} · ${esc(i.spec)}</li>`).join('')}</ul>` : '<p style="font-family:sans-serif">(none selected)</p>'}`}
+${partner ? '' : `<h3 style="font-family:sans-serif">Selected specifications</h3>${items.length ? `<ul style="font-family:sans-serif">${items.map((i) => `<li>${esc(i.name)} — ${esc(i.sku)} · ${esc(i.spec)}${i.price ? ` · <strong>$${i.price}/kit</strong> listed` : ''}</li>`).join('')}</ul>` : '<p style="font-family:sans-serif">(none selected)</p>'}`}
 <h3 style="font-family:sans-serif">${partner ? 'Proposal' : 'Requirements'}</h3>
 <p style="font-family:sans-serif;white-space:pre-wrap">${esc(f.message)}</p>
 <p style="font-family:sans-serif;color:#777;font-size:12px">Reply to this email to answer the customer directly.</p>`;
@@ -69,7 +69,20 @@ export default {
     if (Number(request.headers.get('Content-Length') || 0) > 20000) return json({ ok: false, error: 'Enquiry is too long.' }, 413, cors);
 
     let input;
-    try { input = await request.json(); } catch { return json({ ok: false, error: 'Invalid request.' }, 400, cors); }
+    try {
+      const reader = request.body?.getReader();
+      if (!reader) return json({ ok: false, error: 'Invalid request.' }, 400, cors);
+      const chunks = []; let size = 0;
+      while (true) {
+        const {done, value} = await reader.read(); if (done) break;
+        size += value.byteLength;
+        if (size > 20000) { await reader.cancel(); return json({ok:false,error:'Enquiry is too long.'},413,cors); }
+        chunks.push(value);
+      }
+      const bytes = new Uint8Array(size); let offset = 0;
+      for (const chunk of chunks) { bytes.set(chunk, offset); offset += chunk.byteLength; }
+      input = JSON.parse(new TextDecoder().decode(bytes));
+    } catch { return json({ ok: false, error: 'Invalid request.' }, 400, cors); }
 
     // Bot traps: a hidden field humans never fill, and a minimum time on the form.
     // Answer "ok" so bots get no signal, but send nothing.
@@ -86,16 +99,17 @@ export default {
     const { subject, text, html } = compose(parsed);
 
     try {
-      await env.EMAIL.send({
+      const receipt = await env.EMAIL.send({
         to: env.TO_EMAIL,
         from: { email: env.FROM_EMAIL, name: 'VexronPeptides Website' },
         replyTo: parsed.fields.email,
         subject, text, html,
       });
+      if (!receipt?.messageId) throw new Error('Email service did not confirm acceptance');
+      return json({ ok: true, messageId: receipt.messageId }, 200, cors);
     } catch (err) {
       console.error('send failed', err);
       return json({ ok: false, error: 'We could not send your enquiry right now.' }, 502, cors);
     }
-    return json({ ok: true }, 200, cors);
   },
 };

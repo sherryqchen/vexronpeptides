@@ -25,3 +25,44 @@
 
 /* Full brand name fits the partnership graphic at mobile widths. */
 .partner-graphic>span{font-size:clamp(22px,3vw,32px);letter-spacing:-.025em;max-width:100%;padding-inline:16px}
+.topbar-contact{display:flex;gap:18px;align-items:center}
+.topbar a{color:inherit;text-decoration:none;display:inline-flex;align-items:center;gap:6px}
+.topbar a:hover{color:white;text-decoration:underline}
+.topbar-wa svg{width:14px;height:14px}
+.cta-actions{display:flex;flex-direction:column;gap:12px;flex-shrink:0}
+.button.outline-light{background:transparent;border-color:#ffffff80;color:white;gap:8px}
+.button.outline-light:hover{background:#ffffff1a;border-color:white}
+.footer-top>div>a.footer-wa{display:flex;align-items:center;gap:7px}
+.wa-product{margin-top:10px;gap:8px}
+.direct-wa{display:inline-flex;align-items:center;gap:6px;font-size:14px;font-weight:600;color:var(--navy);text-decoration:none;margin-top:4px}
+.direct-wa:hover{text-decoration:underline}
+.enquiry-help .button{gap:8px}
+.text-link svg{vertical-align:-4px;margin-right:4px}
+.wa-float{position:fixed;right:20px;bottom:20px;z-index:90;display:inline-flex;align-items:center;gap:8px;padding:12px 18px;border-radius:999px;background:#128c4a;color:white;font-size:14px;font-weight:600;text-decoration:none;box-shadow:0 6px 24px #0b2e4a40;transition:transform .2s,background .2s}
+.wa-float:hover{background:#0e7a40;transform:translateY(-2px)}
+.wa-float svg{width:20px;height:20px}
+@media (max-width:640px){.topbar-slogan{display:none}.topbar .wrap{justify-content:center}.topbar .wrap span.topbar-contact{display:flex;gap:14px;font-size:11px;letter-spacing:.02em}.topbar-contact a:last-child{display:none}.cta-actions{width:100%}.cta-actions .button{width:100%}.wa-float{right:14px;bottom:14px;padding:13px}.wa-float span{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}#toast{bottom:84px}}
+.topbar a span{display:inline!important}
+.footer-wa span,.direct-wa span,.topbar-wa span{white-space:nowrap}
+.direct-email{font-size:15px;word-break:normal;overflow-wrap:anywhere}
+.quick-add{display:flex;flex-direction:column;gap:8px;margin:-8px 0 16px}
+.quick-variant{width:100%;height:40px;border:1px solid #c8d5df;border-radius:var(--radius);padding:0 12px;background-color:white;font-size:13px;color:var(--ink);cursor:pointer}
+.quick-add-btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;width:100%;min-height:42px;padding:9px 12px;border:1px solid var(--navy);border-radius:var(--radius);background:var(--navy);color:white;font-size:13px;font-weight:550;transition:background .2s}
+.quick-add-btn:hover{background:#18517b}
+.quick-add-btn svg{width:16px;height:16px;display:none}
+.quick-add-btn.added{background:#eaf6ef;border-color:#8fcfa8;color:#1d6b3f}
+.quick-add-btn.added svg{display:block}
+#toast.visible{pointer-events:auto}
+#toast a{color:#9fdcff;font-weight:600;white-space:nowrap;margin-left:6px}
+#toast a:hover{color:white}
+@keyframes bump{40%{transform:scale(1.08)}}
+.quote-nav.bump{animation:bump .4s ease}
+@media (max-width:760px){.quick-add{margin:-4px 0 12px;gap:6px}.quick-variant{height:38px;font-size:12px;padding:0 8px;padding-right:28px!important;background-position:right 9px center}.quick-add-btn{min-height:40px;font-size:12px;padding:8px 6px}}
+.card-body p.card-price{margin:-14px 0 16px;font-size:13px;color:var(--muted)}
+.card-price strong{font:600 20px Manrope,sans-serif;color:var(--ink);letter-spacing:-.02em}
+.price-display{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 10px;margin:-6px 0 18px;padding:14px 16px;background:var(--pale);border-radius:var(--radius)}
+.price-display strong{font:600 30px Manrope,sans-serif;letter-spacing:-.03em;color:var(--ink)}
+.price-display span{font-size:12px;color:var(--muted)}
+.price-display .price-volume{flex-basis:100%;color:var(--blue);font-weight:500}
+.item-price{color:var(--ink)!important;font-weight:600;margin-top:3px}
+@media (max-width:760px){.card-body p.card-price{margin:-10px 0 12px;font-size:11px}.card-price strong{font-size:17px}.price-display strong{font-size:26px}}

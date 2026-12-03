@@ -3,5 +3,5 @@
   "domain": "vexronpeptides.com",
   "origin": "https://vexronpeptides.com",
   "logo": "/assets/vexronpeptides-logo.jpg",
-  "enquiryEndpoint": ""
+  "enquiryEndpoint": "https://api.vexronpeptides.com/enquiry"
 }

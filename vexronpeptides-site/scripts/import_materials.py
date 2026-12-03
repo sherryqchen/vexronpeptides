@@ -12,9 +12,25 @@ catalog = ROOT / 'source-materials/catalog-source.xls'
 if not catalog.exists():
     shutil.copy2(SOURCE / '产品功效表 .xls', catalog)
 sheet = xlrd.open_workbook(catalog).sheet_by_index(0)
-# Initial site scope: peptide catalog only. Non-peptide chemicals, hormones,
-# steroids, tablets, toxins and reconstitution solutions are not imported.
-excluded = {'HCG','HMG','EPO','Insulin','Botulinum toxin','Melatonin','AICAR','NAD+','5-amino-1mq','Cerebrolysin','Hyaluronic acid','Lipo-C with vitamins B12','Alprostadil','HGH 191AA(Somatropin）','phosphate buffered saline 无菌水','Benzyl Alcoh 0.9% 抑菌水','Asetic Acid water 0.6% 醋酸水','Dermorphin'}
+# Site scope: the first sheet only. The oil (油剂) and tablet (片剂) sheets
+# (anabolic steroids, SARMs, prescription drugs, DNP) are not imported, and
+# neither are the prescription / controlled items below from the first sheet.
+excluded = {'HCG','HMG','EPO','Insulin','Botulinum toxin','Alprostadil','HGH 191AA(Somatropin）','Dermorphin'}
+# Display names and categories for non-peptide rows of the first sheet.
+renamed = {'5-amino-1mq':'5-Amino-1MQ','Hyaluronic acid':'Hyaluronic Acid','Lipo-C with vitamins B12':'Lipo-C with Vitamin B12',
+           'phosphate buffered saline 无菌水':'Phosphate-Buffered Saline (Sterile Water)',
+           'Benzyl Alcoh 0.9% 抑菌水':'Bacteriostatic Water (0.9% Benzyl Alcohol)','Asetic Acid water 0.6% 醋酸水':'Acetic Acid Water 0.6%'}
+categories = {'AICAR':'Research compounds','Melatonin':'Research compounds','NAD+':'Research compounds','5-Amino-1MQ':'Research compounds',
+              'Hyaluronic Acid':'Research compounds','Lipo-C with Vitamin B12':'Research compounds','Cerebrolysin':'Peptides',
+              'Phosphate-Buffered Saline (Sterile Water)':'Reconstitution supplies','Bacteriostatic Water (0.9% Benzyl Alcohol)':'Reconstitution supplies',
+              'Acetic Acid Water 0.6%':'Reconstitution supplies'}
+def parse_price(cell):
+    # 'Retail Price($) <10kits', USD per kit; reconstitution waters are written as '1/ boxes: $5/box'.
+    if isinstance(cell, float): value = cell
+    else:
+        m = re.search(r'\$\s*(\d+(?:\.\d+)?)\s*/\s*box', str(cell)); assert m, cell; value = float(m.group(1))
+    assert value > 0, cell
+    return int(value) if value == int(value) else value
 products = []
 current = None
 for row in range(2, sheet.nrows):
@@ -23,16 +39,17 @@ for row in range(2, sheet.nrows):
     if name:
         current = None
         if name in excluded: continue
-        clean = ' '.join(name.replace('（',' (').replace('）',')').split())
+        clean = renamed.get(name) or ' '.join(name.replace('（',' (').replace('）',')').split())
         slug = re.sub('[^a-z0-9]+','-',clean.lower()).strip('-')
         current = next((p for p in products if p['slug']==slug), None)
         if current is None:
             current = {'name':clean,'slug':slug,'cas':str(cells[5]).strip(),'variants':[], 'sourceRow':row+1}
             products.append(current)
     if current:
-        sku = str(cells[1]).removesuffix('.0')
-        spec = str(cells[3]).replace('，', ', ').strip()
-        current['variants'].append({'sku':sku,'spec':spec,'note':str(cells[6]).strip()})
+        sku = str(cells[1]).removesuffix('.0').replace(' ', '')
+        if sku:
+            spec = ' '.join(str(cells[3]).replace('，', ', ').split())
+            current['variants'].append({'sku':sku,'spec':spec,'note':str(cells[6]).strip(),'price':parse_price(cells[4])})
 reports=[]
 for info in json.loads((ROOT/'source-materials/drive-coa-index.json').read_text()):
     source=SOURCE/'Coa'/info['name']
@@ -50,8 +67,8 @@ for info in json.loads((ROOT/'source-materials/drive-coa-index.json').read_text(
         pdfium.PdfDocument(str(source))[0].render(scale=1.3).to_pil().save(OUT/'report-preview.png')
 for p in products:
     p['reports']=[r['id'] for r in reports if r['sku'] in [v['sku'] for v in p['variants']]]
-    p['category']='Blends' if '+' in p['name'] or p['name'].startswith('Glow') else 'Peptides'
-data={'products':products,'reports':reports,'contact':{'email':'info@vexronpeptides.com','whatsapp':''}}
+    p['category']=categories.get(p['name']) or ('Blends' if '+' in p['name'] or p['name'].startswith('Glow') else 'Peptides')
+data={'products':products,'reports':reports,'contact':{'email':'info@vexronpeptides.com','whatsapp':'+852 5438 8042'}}
 (ROOT/'source-materials/site-data.json').write_text(json.dumps(data,ensure_ascii=False,indent=2))
 shutil.copy2(SOURCE/'video/WhatsApp Video 2026-11-12 at 16.13.38.mp4',OUT/'supply-video.mp4')
 poster = Path(os.environ.get('SUPPLY_POSTER_PATH', str(OUT/'supply-poster.jpg')))

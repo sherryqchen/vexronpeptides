@@ -13,8 +13,8 @@
 
 ```sh
 npx wrangler login
-npx wrangler email sending enable vexronpeptides.com   # 自动添加 SPF / DKIM 记录
-npx wrangler email sending dns get vexronpeptides.com  # 确认记录已生效（一般 5–15 分钟）
+npx wrangler email sending enable notify.vexronpeptides.com   # 自动添加 SPF / DKIM 记录
+npx wrangler email sending dns get notify.vexronpeptides.com  # 确认记录已生效（一般 5–15 分钟）
 cd enquiry-worker && npx wrangler deploy
 ```
 
@@ -46,3 +46,11 @@ cd enquiry-worker && npx wrangler deploy
 ## 测试
 
 `npm test` 会同时运行网站检查和 `enquiry-worker/test.mjs`（离线，模拟发信，不会真的发邮件）。
+
+## 当前配置
+
+发送接口：https://api.vexronpeptides.com/enquiry
+
+收件人：info@vexronpeptides.com（已验证）。发件人：enquiries@notify.vexronpeptides.com。Reply-To 为客户填写的邮箱。
+
+前端配置位于 source-materials/brand.json；网站与此 Worker 分别部署。允许正式域名、Sites 私有预览及本地 4173–4193 端口。
