@@ -1,4 +1,4 @@
-// Vexron Peptides enquiry endpoint: receives the website's quote / partnership form
+// Vexron Peptides inquiry endpoint: receives the website's quote / partnership form
 // and emails it to the sales inbox through Cloudflare Email Service.
 
 import policy from '../../source-materials/sales-policy.json' with { type: 'json' };
@@ -47,7 +47,7 @@ export function validate(input) {
 
 export function compose({ mode, fields: f, items, flags = [] }) {
   const partner = mode === 'partner';
-  const subject = `Vexron Peptides ${partner ? 'Partnership' : 'Quote'} enquiry: ${f.company} (${f.country})`;
+  const subject = `Vexron Peptides ${partner ? 'Partnership' : 'Quote'} inquiry: ${f.company} (${f.country})`;
   const rows = [
     ['Name', f.name], ['Email', f.email], ['Company', f.company], ['Country / region', f.country],
     ...(partner ? [['Type', f.type || '—'], ['Company website', f.website], ['Terms of Sale', `Accepted (version ${policy.termsLastUpdated})`]]
@@ -59,7 +59,7 @@ export function compose({ mode, fields: f, items, flags = [] }) {
     ...rows.map(([k, v]) => `${k}: ${v}`),
     ...(partner ? [] : ['', 'Selected specifications:', ...(items.length ? items.map((i) => `- ${i.name} | ${i.sku} | ${i.spec}${i.price ? ` | $${i.price}/kit listed` : ''}`) : ['(none selected)'])]),
     '', partner ? 'Proposal:' : 'Research application and requirements:', f.message, '',
-    'Verify the organisation before sending a quotation. Reply to this email to answer the customer directly.',
+    'Verify the organization before sending a quotation. Reply to this email to answer the customer directly.',
   ].join('\n');
   const html = `<h2 style="font-family:sans-serif">${esc(subject)}</h2>
 <table style="font-family:sans-serif;border-collapse:collapse">${rows.map(([k, v]) => `<tr><td style="padding:4px 12px 4px 0;color:#555">${esc(k)}</td><td style="padding:4px 0"><strong>${esc(v)}</strong></td></tr>`).join('')}</table>
@@ -79,7 +79,7 @@ export default {
     if (request.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors });
     if (request.method !== 'POST') return json({ ok: false, error: 'Method not allowed.' }, 405, cors);
     if (!(request.headers.get('Content-Type') || '').includes('application/json')) return json({ ok: false, error: 'Invalid request.' }, 415, cors);
-    if (Number(request.headers.get('Content-Length') || 0) > 20000) return json({ ok: false, error: 'Enquiry is too long.' }, 413, cors);
+    if (Number(request.headers.get('Content-Length') || 0) > 20000) return json({ ok: false, error: 'Inquiry is too long.' }, 413, cors);
 
     let input;
     try {
@@ -89,7 +89,7 @@ export default {
       while (true) {
         const {done, value} = await reader.read(); if (done) break;
         size += value.byteLength;
-        if (size > 20000) { await reader.cancel(); return json({ok:false,error:'Enquiry is too long.'},413,cors); }
+        if (size > 20000) { await reader.cancel(); return json({ok:false,error:'Inquiry is too long.'},413,cors); }
         chunks.push(value);
       }
       const bytes = new Uint8Array(size); let offset = 0;
@@ -104,7 +104,7 @@ export default {
     if (env.RATE_LIMITER) {
       const ip = request.headers.get('CF-Connecting-IP') || 'unknown';
       const { success } = await env.RATE_LIMITER.limit({ key: ip });
-      if (!success) return json({ ok: false, error: 'Too many enquiries from this connection. Please try again later or email us directly.' }, 429, cors);
+      if (!success) return json({ ok: false, error: 'Too many inquiries from this connection. Please try again later or email us directly.' }, 429, cors);
     }
 
     const parsed = validate(input);
@@ -122,7 +122,7 @@ export default {
       return json({ ok: true, messageId: receipt.messageId }, 200, cors);
     } catch (err) {
       console.error('send failed', err);
-      return json({ ok: false, error: 'We could not send your enquiry right now.' }, 502, cors);
+      return json({ ok: false, error: 'We could not send your inquiry right now.' }, 502, cors);
     }
   },
 };
